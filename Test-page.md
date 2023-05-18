@@ -1,4 +1,4 @@
-# Browser integeation page:
+# Browser integration page:
 
 [Client mode, any world](arteranos://localhost/)
 
