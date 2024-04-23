@@ -4,8 +4,8 @@ You can travel to world and servers with several methods, all with the "travel" 
 ## Travel to world...
 
 Shows a prioritized list of worlds, both with the favourited worlds, worlds with friends residing in, and pepular worlds.
-- "Visit world" means to connect to a matching server (meaning, server with friends or a good coverage of the content filters). If there is no server available, Arteranos puts up the host mode and logs you in -- technically, putting a server online for visiting the specific world for you and your friends.
-- "Change world" You and all logged-in users will experience a world-changing event... pun intended :) The server will switch worlds, and commands all the connected clients will go along.
+- `Visit world` means to connect to a matching server (meaning, server with friends or a good coverage of the content filters). If there is no server available, Arteranos puts up the host mode and logs you in -- technically, putting a server online for visiting the specific world for you and your friends.
+- `Change world` You and all logged-in users will experience a world-changing event... pun intended :) The server will switch worlds, and commands all the connected clients will go along.
 
 ## Travel to server...
 
